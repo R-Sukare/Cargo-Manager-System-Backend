@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoManager", "CargoManager\CargoManager.csproj", "{EC7CB85C-DD93-4DB8-AE77-7F4F8A30DF94}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoManagerTests", "CargoManagerTests\CargoManagerTests.csproj", "{F5686F05-7CA4-426D-8A2B-BC9730410A32}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC7CB85C-DD93-4DB8-AE77-7F4F8A30DF94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC7CB85C-DD93-4DB8-AE77-7F4F8A30DF94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC7CB85C-DD93-4DB8-AE77-7F4F8A30DF94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC7CB85C-DD93-4DB8-AE77-7F4F8A30DF94}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5686F05-7CA4-426D-8A2B-BC9730410A32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5686F05-7CA4-426D-8A2B-BC9730410A32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5686F05-7CA4-426D-8A2B-BC9730410A32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5686F05-7CA4-426D-8A2B-BC9730410A32}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
