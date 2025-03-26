@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "yQ4Qr0kANf/AtDM9QcApFvYDDEFKTl10oh6FGnjEnlI=",
+  "Source": "ProductMicroServices",
+  "BasePath": "_content/ProductMicroServices",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -7,6 +7,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoManager", "CargoManage
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoManagerTests", "CargoManagerTests\CargoManagerTests.csproj", "{F5686F05-7CA4-426D-8A2B-BC9730410A32}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductMicroServices", "ProductMicroServices\ProductMicroServices.csproj", "{2DB52B2C-DC4E-4761-8994-4DAD51FE7C13}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIGateway", "APIGateway\APIGateway.csproj", "{526167B9-C4DC-4BC3-811F-5AC8FBB456E2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +25,14 @@ Global
 		{F5686F05-7CA4-426D-8A2B-BC9730410A32}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F5686F05-7CA4-426D-8A2B-BC9730410A32}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F5686F05-7CA4-426D-8A2B-BC9730410A32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2DB52B2C-DC4E-4761-8994-4DAD51FE7C13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DB52B2C-DC4E-4761-8994-4DAD51FE7C13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DB52B2C-DC4E-4761-8994-4DAD51FE7C13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DB52B2C-DC4E-4761-8994-4DAD51FE7C13}.Release|Any CPU.Build.0 = Release|Any CPU
+		{526167B9-C4DC-4BC3-811F-5AC8FBB456E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{526167B9-C4DC-4BC3-811F-5AC8FBB456E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{526167B9-C4DC-4BC3-811F-5AC8FBB456E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{526167B9-C4DC-4BC3-811F-5AC8FBB456E2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

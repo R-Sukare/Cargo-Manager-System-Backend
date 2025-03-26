@@ -1,0 +1,78 @@
+{
+    "Routes": [
+        {
+            "ReRoutesCaseSensitive": false,
+            "DownstreamPathTemplate": "/api/Product/GetProductById/{id}",
+            "DownstreamScheme": "https",
+
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7074
+                }
+            ],
+            "UpstreamPathTemplate": "/gateway/GetProd/{id}",
+            "UpstreamHttpMethod": [ "GET" ]
+        },
+        {
+            "ReRoutesCaseSensitive": false,
+            "DownstreamPathTemplate": "/api/Product/order/{orderId}",
+            "DownstreamScheme": "https",
+
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7074
+                }
+            ],
+            "UpstreamPathTemplate": "/gateway/GetOrderId/{orderId}",
+            "UpstreamHttpMethod": [ "GET" ]
+        },
+        {
+            "ReRoutesCaseSensitive": false,
+            "DownstreamPathTemplate": "/api/Product/AddProduct",
+            "DownstreamScheme": "https",
+
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7074
+                }
+            ],
+            "UpstreamPathTemplate": "/gateway/PostProd",
+            "UpstreamHttpMethod": [ "POST" ]
+        },
+        {
+            "ReRoutesCaseSensitive": false,
+            "DownstreamPathTemplate": "/api/Product/UpdateProduct",
+            "DownstreamScheme": "https",
+
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7074
+                }
+            ],
+            "UpstreamPathTemplate": "/gateway/UpdateProd",
+            "UpstreamHttpMethod": [ "PUT" ]
+        },
+        {
+            "ReRoutesCaseSensitive": false,
+            "DownstreamPathTemplate": "/api/Product/DeleteProduct/{id}",
+            "DownstreamScheme": "https",
+
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7074
+                }
+            ],
+            "UpstreamPathTemplate": "/gateway/DeleteProd/{id}",
+            "UpstreamHttpMethod": [ "Delete" ]
+        }
+    ],
+    "GlobalConfiguration": {
+        "BaseUrl": "https://localhost:7187"
+        //Gateway URL
+    }
+}

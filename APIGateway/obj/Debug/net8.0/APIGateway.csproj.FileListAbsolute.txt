@@ -1,0 +1,95 @@
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\appsettings.json
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\configuration.json
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\APIGateway.staticwebassets.endpoints.json
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\APIGateway.exe
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\APIGateway.deps.json
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\APIGateway.runtimeconfig.json
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\APIGateway.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\APIGateway.pdb
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\FluentValidation.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\IPAddressRange.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Microsoft.Extensions.DiagnosticAdapter.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Ocelot.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.csproj.AssemblyReference.cache
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.AssemblyInfoInputs.cache
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.AssemblyInfo.cs
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.csproj.CoreCompileInputs.cache
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\scopedcss\bundle\APIGateway.styles.css
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\staticwebassets\msbuild.APIGateway.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\staticwebassets\msbuild.APIGateway.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\staticwebassets\msbuild.build.APIGateway.props
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.APIGateway.props
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.APIGateway.props
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.csproj.Up2Date
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\refint\APIGateway.dll
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.pdb
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\APIGateway.genruntimeconfig.cache
+C:\Users\RISHARAJ\Downloads\CMS-Backend-main\CMS-Backend-main\APIGateway\obj\Debug\net8.0\ref\APIGateway.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\appsettings.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\configuration.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\APIGateway.staticwebassets.endpoints.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\APIGateway.exe
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\APIGateway.deps.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\APIGateway.runtimeconfig.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\APIGateway.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\APIGateway.pdb
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\FluentValidation.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\IPAddressRange.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Microsoft.Extensions.DiagnosticAdapter.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Ocelot.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.csproj.AssemblyReference.cache
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.AssemblyInfoInputs.cache
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.AssemblyInfo.cs
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.csproj.CoreCompileInputs.cache
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.sourcelink.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\scopedcss\bundle\APIGateway.styles.css
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\staticwebassets\msbuild.APIGateway.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\staticwebassets\msbuild.APIGateway.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\staticwebassets\msbuild.build.APIGateway.props
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.APIGateway.props
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.APIGateway.props
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.csproj.Up2Date
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\refint\APIGateway.dll
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.pdb
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\APIGateway.genruntimeconfig.cache
+C:\Users\KARTGUPT\Documents\FinalCargo\CargoManager - Updated\APIGateway\obj\Debug\net8.0\ref\APIGateway.dll
