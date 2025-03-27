@@ -9,4 +9,6 @@ public interface IEmployee
     Task<IEnumerable<CargoOrder>> SearchOrdersAsync(int id);
     Task<IEnumerable<CargoType>> SearchCargoTypesAsync(string keyword);
     Task<IEnumerable<City>> SearchCitiesAsync(string keyword);
+    Task<bool> AddCustomerAsync(Customer customer);
+
 }

@@ -139,7 +139,7 @@ namespace CargoManager.Repositories
 
                 if (SourceGetPass.IsIn && SourceGetPass.IsOut && DestinationGetPass.IsIn && DestinationGetPass.IsOut)
                 {
-                    orderAlreadyExists.Status = "Delieverd";
+                    orderAlreadyExists.Status = "Delivered";
                 }
                 else if (SourceGetPass.IsIn && SourceGetPass.IsOut && DestinationGetPass.IsIn && !DestinationGetPass.IsOut)
                 {
@@ -182,6 +182,6 @@ namespace CargoManager.Repositories
             return true;
         }
 
-     
+
     }
 }

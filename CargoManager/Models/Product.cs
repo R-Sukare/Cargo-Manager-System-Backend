@@ -14,7 +14,5 @@ public class Product
 
     [Required, Column(TypeName = "decimal(18,2)")]
     public decimal Weight { get; set; }
-
     public string Description { get; set; }
-    public string Name { get; set; }
 }

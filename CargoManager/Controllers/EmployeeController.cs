@@ -1,6 +1,7 @@
 ﻿using CargoManager.Models;
 using CargoManager.Repositories;
 using Microsoft.AspNetCore.Mvc;
+using NuGet.Protocol.Core.Types;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 
@@ -19,7 +20,7 @@ namespace CargoManager.Controllers
 
         // Get Employee by ID
         [HttpGet("get-by-id")]
-        public async Task<ActionResult<Employee>> GetEmployeeById([FromQuery]int employeeId)
+        public async Task<ActionResult<Employee>> GetEmployeeById([FromQuery] int employeeId)
         {
             var employee = await _respository.GetByIdAsync(employeeId);
             if (employee == null || employee.EmployeeId == 0)
@@ -31,7 +32,7 @@ namespace CargoManager.Controllers
 
         // Update Employee's Own Record
         [HttpPut("update-employee")]
-        public async Task<ActionResult<bool>> UpdateEmployeeRecord([FromQuery]int id,[FromQuery] string Name,[FromQuery] string PhoneNo)
+        public async Task<ActionResult<bool>> UpdateEmployeeRecord([FromQuery] int id, [FromQuery] string Name, [FromQuery] string PhoneNo)
         {
             //if (employee == null)
             //{
@@ -78,5 +79,25 @@ namespace CargoManager.Controllers
             var cities = await _respository.SearchCitiesAsync(keyword);
             return Ok(cities);
         }
+
+        [HttpPost("register-customer")]
+        public async Task<IActionResult> AddCustomerAsync([FromBody] Customer customer)
+        {
+            try
+            {
+                bool isRegistered = await _respository.AddCustomerAsync(customer);
+                if (isRegistered)
+                {
+                    return Ok("Customer registered successfully");
+                }
+                return BadRequest("Customer already exists!");
+            }
+            catch (ArgumentNullException e)
+            {
+                return BadRequest(e.Message);
+            }
+        }
+
+
     }
 }

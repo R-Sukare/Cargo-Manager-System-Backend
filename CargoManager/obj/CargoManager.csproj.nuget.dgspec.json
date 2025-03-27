@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\KARTGUPT\\Documents\\FinalCargo\\CargoManager - Updated\\CargoManager\\CargoManager.csproj": {}
+    "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\CargoManager.csproj": {}
   },
   "projects": {
-    "C:\\Users\\KARTGUPT\\Documents\\FinalCargo\\CargoManager - Updated\\CargoManager\\CargoManager.csproj": {
+    "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\CargoManager.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\KARTGUPT\\Documents\\FinalCargo\\CargoManager - Updated\\CargoManager\\CargoManager.csproj",
+        "projectUniqueName": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\CargoManager.csproj",
         "projectName": "CargoManager",
-        "projectPath": "C:\\Users\\KARTGUPT\\Documents\\FinalCargo\\CargoManager - Updated\\CargoManager\\CargoManager.csproj",
-        "packagesPath": "C:\\Users\\KARTGUPT\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\KARTGUPT\\Documents\\FinalCargo\\CargoManager - Updated\\CargoManager\\obj\\",
+        "projectPath": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\CargoManager.csproj",
+        "packagesPath": "C:\\Users\\RASATYAW\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\KARTGUPT\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\RASATYAW\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
