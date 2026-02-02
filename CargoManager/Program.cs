@@ -16,7 +16,10 @@ namespace CargoManager
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            // Add services to the container.
+            builder.Logging.ClearProviders();
+            builder.Logging.AddConsole();
+            builder.Logging.AddDebug();
+
             builder.Services.AddScoped<IEmployee, EmployeeRepository>();
             builder.Services.AddScoped<IAdministrator, AdministratorRepository>();
             builder.Services.AddScoped<ICargoDetails, CargoDetailsRepository>();
@@ -32,16 +35,17 @@ namespace CargoManager
                 options.AddPolicy("MyPolicy", opt =>
                 {
                     opt.AllowAnyHeader();
-                    opt.AllowAnyMethod(); opt.AllowAnyOrigin();
+                    opt.AllowAnyMethod(); 
+                    opt.AllowAnyOrigin();
                 });
             });
+
             builder.Services.AddControllers().AddJsonOptions(options =>
             {
                 options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
             });
 
             builder.Services.AddControllers();
-            // Learn more about configuring S  wagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen(opt =>
             {
@@ -70,8 +74,10 @@ namespace CargoManager
                         new string[] { }
                     }
                 });
-            }); builder.Services.AddDbContext<CargoManagerDbContext>(options =>
-options.UseSqlServer(builder.Configuration.GetConnectionString("myconn")));
+            }); 
+            
+            builder.Services.AddDbContext<CargoManagerDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("myconn")));
+
             builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
                .AddJwtBearer(options =>
                {
@@ -81,10 +87,8 @@ options.UseSqlServer(builder.Configuration.GetConnectionString("myconn")));
                        ValidateAudience = true,
                        ValidateLifetime = true,
                        ValidateIssuerSigningKey = true,
-                       ValidIssuer = "https://localhost:7237",
-                       // ValidIssuer = builder.Configuration["JWT:issuer"],
-                       ValidAudience = "https://localhost:7237",
-                       // ValidateAudience = builder.Configuration["JWT:audience"],
+                       ValidIssuer = "https://localhost:7280",
+                       ValidAudience = "https://localhost:4200",
                        IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes("Thisismysecretkeyforjwtapplicationindotnet8"))
                    };
                });
@@ -102,10 +106,7 @@ options.UseSqlServer(builder.Configuration.GetConnectionString("myconn")));
             app.UseHttpsRedirection();
             app.UseAuthentication();
             app.UseAuthorization();
-
-
             app.MapControllers();
-
             app.Run();
         }
     }

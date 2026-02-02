@@ -19,22 +19,6 @@ namespace CargoManager.Controllers
             _context = context;
         }
 
-        [HttpPost("Registration")]
-        public IActionResult Register([FromBody] Employee emp)
-        {
-            if (ModelState.IsValid)
-            {
-                // Hash the password before saving
-                var passwordHasher = new PasswordHasher<Employee>();
-                emp.PasswordHash = passwordHasher.HashPassword(emp, emp.PasswordHash);
-
-                _context.Employees.Add(emp);
-                _context.SaveChanges();
-                return CreatedAtAction(nameof(Register), new { userId = emp.EmployeeId }, emp);
-            }
-            return BadRequest();
-        }
-
         [HttpPost("Login")]
         public IActionResult Login([FromBody] LoginModel login)
         {
@@ -54,7 +38,8 @@ namespace CargoManager.Controllers
                     UserName = existing.Name,
                     UserId = existing.EmployeeId,
                     UserEmail = existing.Email,
-                    Token = token
+                    Token = token,
+                    Role = "employee",
                 };
 
                 return Ok(response);
@@ -68,15 +53,17 @@ namespace CargoManager.Controllers
             var claims = new[]
             {
                 new Claim(ClaimTypes.Name, existing.Name),
-                new Claim(ClaimTypes.Email, existing.Email)
+                new Claim(ClaimTypes.Email, existing.Email),
+                new Claim("role", "employee")
+
             };
 
             var secretKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes("Thisismysecretkeyforjwtapplicationindotnet8"));
             var signInCredentials = new SigningCredentials(secretKey, SecurityAlgorithms.HmacSha256);
 
             var tokenOptions = new JwtSecurityToken(
-                issuer: "https://localhost:7237",
-                audience: "https://localhost:7280/api/EmployeeAuth",
+                issuer: "https://localhost:7280",
+                audience: "https://localhost:4200",
                 claims: claims,
                 expires: DateTime.Now.AddMinutes(30),
                 signingCredentials: signInCredentials

@@ -53,6 +53,7 @@ namespace CargoManager.Controllers
                     response.UserId = existing.CustomerId;
                     response.UserEmail = existing.Email;
                     response.Token = token;
+                    response.Role = "customer";
                     return Ok(response);
                 }
             }
@@ -64,17 +65,18 @@ namespace CargoManager.Controllers
             var claims = new[]
             {
                 new Claim(ClaimTypes.Name, existing.Name),
-                new Claim(ClaimTypes.Email, existing.Email)
+                new Claim(ClaimTypes.Email, existing.Email),
+                new Claim("role", "customer")
             };
 
             var secretKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes("Thisismysecretkeyforjwtapplicationindotnet8"));
             var signInCredentials = new SigningCredentials(secretKey, SecurityAlgorithms.HmacSha256);
 
             var tokenOptions = new JwtSecurityToken(
-                issuer: "https://localhost:7237",
-                audience: "https://localhost:7237",
+                issuer: "https://localhost:7280",
+                audience: "https://localhost:4200",
                 claims: claims,
-                expires: DateTime.Now.AddMinutes(5),
+                expires: DateTime.Now.AddMinutes(1),
                 signingCredentials: signInCredentials
             );
 

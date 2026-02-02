@@ -1,5 +1,6 @@
 ﻿using CargoManager.Models;
 using CargoManager.Repositories;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using NuGet.Protocol.Core.Types;
 using System.Collections.Generic;
@@ -18,6 +19,7 @@ namespace CargoManager.Controllers
             _respository = respository;
         }
 
+        [Authorize(Roles = "admin, employee")] 
         // Get Employee by ID
         [HttpGet("get-by-id")]
         public async Task<ActionResult<Employee>> GetEmployeeById([FromQuery] int employeeId)
@@ -30,15 +32,11 @@ namespace CargoManager.Controllers
             return Ok(employee);
         }
 
+        [Authorize(Roles = "employee")]
         // Update Employee's Own Record
-        [HttpPut("update-employee")]
+        [HttpPatch("update-employee")]
         public async Task<ActionResult<bool>> UpdateEmployeeRecord([FromQuery] int id, [FromQuery] string Name, [FromQuery] string PhoneNo)
         {
-            //if (employee == null)
-            //{
-            //    return BadRequest("Invalid employee data.");
-            //}
-
             var result = await _respository.UpdateSelfRecordAsync(id, Name, PhoneNo);
             if (!result)
             {
@@ -48,6 +46,7 @@ namespace CargoManager.Controllers
             return Ok(result);
         }
 
+        [Authorize(Roles = "admin, employee")]
         // Search Customers by Name
         [HttpGet("search/customers")]
         public async Task<ActionResult<IEnumerable<Customer>>> SearchCustomers(string keyword)
@@ -57,6 +56,7 @@ namespace CargoManager.Controllers
         }
 
         // Search Orders by ID
+        [Authorize(Roles = "admin, employee, customer")]
         [HttpGet("search/orders/{id}")]
         public async Task<ActionResult<IEnumerable<CargoOrder>>> SearchOrders(int id)
         {
@@ -65,6 +65,7 @@ namespace CargoManager.Controllers
         }
 
         // Search Cargo Types by Name
+        [Authorize(Roles = "admin, employee")]
         [HttpGet("search/cargotypes")]
         public async Task<ActionResult<IEnumerable<CargoType>>> SearchCargoTypes(string keyword)
         {
@@ -73,31 +74,12 @@ namespace CargoManager.Controllers
         }
 
         // Search Cities by Name
+        [Authorize(Roles = "admin, employee")]
         [HttpGet("search/cities")]
         public async Task<ActionResult<IEnumerable<City>>> SearchCities(string keyword)
         {
             var cities = await _respository.SearchCitiesAsync(keyword);
             return Ok(cities);
         }
-
-        [HttpPost("register-customer")]
-        public async Task<IActionResult> AddCustomerAsync([FromBody] Customer customer)
-        {
-            try
-            {
-                bool isRegistered = await _respository.AddCustomerAsync(customer);
-                if (isRegistered)
-                {
-                    return Ok("Customer registered successfully");
-                }
-                return BadRequest("Customer already exists!");
-            }
-            catch (ArgumentNullException e)
-            {
-                return BadRequest(e.Message);
-            }
-        }
-
-
     }
 }

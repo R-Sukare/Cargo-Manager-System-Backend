@@ -912,7 +912,7 @@
     "ContainingType": "CargoManager.Controllers.EmployeeController",
     "Method": "UpdateEmployeeRecord",
     "RelativePath": "api/Employee/update-employee",
-    "HttpMethod": "PUT",
+    "HttpMethod": "PATCH",
     "IsController": true,
     "Order": 0,
     "Parameters": [
@@ -955,22 +955,6 @@
       {
         "Name": "login",
         "Type": "CargoManager.Models.LoginModel",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "CargoManager.Controllers.EmployeeAuthController",
-    "Method": "Register",
-    "RelativePath": "api/EmployeeAuth/Registration",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "emp",
-        "Type": "Employee",
         "IsRequired": true
       }
     ],

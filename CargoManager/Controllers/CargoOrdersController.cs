@@ -1,5 +1,6 @@
 ﻿using CargoManager.Models;
 using CargoManager.Repositories;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -7,11 +8,11 @@ namespace CargoManager.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "admin, employee, customer")]
     public class CargoOrdersController : ControllerBase
     {
 
         public readonly ICargoOrder _repository;
-
         public CargoOrdersController(ICargoOrder repository)
         {
             _repository = repository;
@@ -20,8 +21,8 @@ namespace CargoManager.Controllers
         [HttpGet("{cargoOrderId}")]
         public async Task<ActionResult<CargoOrder>> GetById(int cargoOrderId)
         {
-            var cargoOder =await _repository.GetByIdAsync(cargoOrderId);
-            if(cargoOder == null)
+            var cargoOder = await _repository.GetByIdAsync(cargoOrderId);
+            if (cargoOder == null)
             {
                 return NotFound();
             }
@@ -99,7 +100,7 @@ namespace CargoManager.Controllers
         public async Task<ActionResult> updateGatePassIdInCargoOrder(int sourceGatePassId, int destinationGatePassId, int orderId)
         {
             var result = await _repository.updateGatePassIdInCargoOrder(sourceGatePassId, destinationGatePassId, orderId);
-            if (result==null)
+            if (result == null)
             {
                 return BadRequest("CargoOrder not found or update status failed");
             }

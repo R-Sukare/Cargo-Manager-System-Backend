@@ -1,10 +1,13 @@
 ﻿using CargoManager.Repositories;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CargoManager.Controllers
 {
+
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "employee,customer")]
     public class CargoDetailsController : ControllerBase
     {
         private readonly ICargoDetails _repository;
@@ -40,7 +43,7 @@ namespace CargoManager.Controllers
 
         // Add new CargoDetails
         [HttpPost]
-        public async Task<ActionResult<CargoDetails>> AddCargoDetails( int cargoOrderId, int productId)
+        public async Task<ActionResult<CargoDetails>> AddCargoDetails(int cargoOrderId, int productId)
         {
             if (cargoOrderId < 0 && productId < 0)
             {
@@ -51,6 +54,6 @@ namespace CargoManager.Controllers
             return CreatedAtAction(nameof(GetCargoDetailsById), new { cargoDetailsId = newCargoDetails.CargoDetailsId }, newCargoDetails);
         }
 
- 
+
     }
 }

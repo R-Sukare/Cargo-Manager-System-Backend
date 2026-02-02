@@ -1323,7 +1323,7 @@
       }
     },
     "/api/Employee/update-employee": {
-      "put": {
+      "patch": {
         "tags": [
           "Employee"
         ],
@@ -1561,37 +1561,6 @@
                 }
               }
             }
-          }
-        }
-      }
-    },
-    "/api/EmployeeAuth/Registration": {
-      "post": {
-        "tags": [
-          "EmployeeAuth"
-        ],
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/Employee"
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/Employee"
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/Employee"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK"
           }
         }
       }
@@ -2339,10 +2308,6 @@
             "format": "double"
           },
           "description": {
-            "type": "string",
-            "nullable": true
-          },
-          "name": {
             "type": "string",
             "nullable": true
           }

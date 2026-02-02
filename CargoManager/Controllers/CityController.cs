@@ -1,5 +1,6 @@
 ﻿using System.Threading.Tasks;
 using CargoManager.Repositories;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -15,6 +16,7 @@ namespace CargoManager.Controllers
             _repository = repository;
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpGet("get-city-by-id/{cityId}")]
 
         public async Task<ActionResult<City>> GetCityById(int cityId)
@@ -27,6 +29,7 @@ namespace CargoManager.Controllers
             return Ok(city);
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpGet("get-city-by-name/{cityName}")]
 
         public async Task<ActionResult<City>> GetCityByName(string cityName)
@@ -39,6 +42,7 @@ namespace CargoManager.Controllers
             return Ok(city);
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpGet("all")]
         public async Task<ActionResult<IEnumerable<City>>> GetAllCities()
         {
@@ -46,6 +50,7 @@ namespace CargoManager.Controllers
             return Ok(cities);
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpGet("state/{state}")]
         public async Task<ActionResult<IEnumerable<City>>> GetCitiesByState(string state)
         {
@@ -58,6 +63,7 @@ namespace CargoManager.Controllers
             return Ok(cities);
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpGet("search/{query}")]
         public async Task<ActionResult<IEnumerable<City>>> SearchCities(string query)
         {
@@ -69,7 +75,7 @@ namespace CargoManager.Controllers
             return Ok(cities);
         }
 
-
+        [Authorize(Roles = "admin, employee")]
         [HttpPost("add-city")]
         public async Task<ActionResult<City>> AddCity([FromBody] City city)
         {
@@ -85,6 +91,7 @@ namespace CargoManager.Controllers
             return CreatedAtAction(nameof(GetCityById), new { cityId = city.CityId }, city);
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpPut("update-city")]
         public async Task<IActionResult> UpdateCity([FromBody] City city)
         {
@@ -103,6 +110,7 @@ namespace CargoManager.Controllers
             return Ok(new { message = "City updated successfully." });
         }
 
+        [Authorize(Roles = "admin, employee, customer")]
         [HttpDelete("delete-city/{cityName}")]
         public async Task<IActionResult> DeleteCity([FromRoute] string cityName)
         {

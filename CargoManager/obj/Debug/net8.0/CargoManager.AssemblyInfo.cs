@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CargoManager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20287c40dcad31a262d33ea949624a3a733b9eca")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f95dbe5eb78f4a675fea691e7a2212c7498d6aad")]
 [assembly: System.Reflection.AssemblyProductAttribute("CargoManager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CargoManager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

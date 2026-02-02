@@ -1,10 +1,13 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using System.Data;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using CargoManager.Controllers;
 
 namespace CargoManager.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    public class AdministratorController : Controller
+    public class AdministratorController : ControllerBase
     {
         private readonly IAdministrator _administrator;
         public AdministratorController(IAdministrator administrator)
@@ -12,6 +15,7 @@ namespace CargoManager.Controllers
             _administrator = administrator;
         }
 
+        [Authorize(Roles = "admin")]
         [HttpPost("register-employee")]
         public async Task<IActionResult> RegisterEmployeeAsync(Employee employee)
         {
@@ -30,6 +34,7 @@ namespace CargoManager.Controllers
             }
         }
 
+        [Authorize(Roles = "admin")]
         [HttpDelete("delete-employee")]
         public async Task<IActionResult> DeleteEmployeeAsync([FromQuery] int id)
         {
@@ -48,6 +53,7 @@ namespace CargoManager.Controllers
             }
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpPut("update-employee")]
         public async Task<IActionResult> UpdateEmployeeAsync(Employee employee)
         {
@@ -66,6 +72,7 @@ namespace CargoManager.Controllers
             }
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpGet("search-employee-name")]
         public async Task<IActionResult> SearchEmployeesAsync([FromQuery] string name)
         {
@@ -76,6 +83,8 @@ namespace CargoManager.Controllers
             }
             return NotFound("Employee not found!");
         }
+
+        [Authorize(Roles = "admin")]
         [HttpPost("add-cargo-type")]
         public async Task<IActionResult> AddCargoTypeAsync([FromBody] CargoType cargoType)
         {
@@ -94,6 +103,7 @@ namespace CargoManager.Controllers
             }
         }
 
+        [Authorize(Roles = "admin")]
         [HttpPut("update-cargo-type")]
         public async Task<IActionResult> UpdateCargoTypeAsync(int cargoTypeId, int basePrice, string name)
         {
@@ -112,6 +122,7 @@ namespace CargoManager.Controllers
             }
         }
 
+        [Authorize(Roles = "admin")]
         [HttpPut("update-city")]
         public async Task<IActionResult> UpdateCityAsync(string city, int price)
         {

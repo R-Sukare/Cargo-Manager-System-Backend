@@ -24,7 +24,7 @@ namespace CargoManager.Models
                 .HasOne(co => co.DestinationCity)
                 .WithMany()
                 .HasForeignKey(co => co.DestinationCityId)
-                .OnDelete(DeleteBehavior.Restrict);
+                .OnDelete(DeleteBehavior.SetNull);
 
             // Employee Relationships
             modelBuilder.Entity<CargoOrder>()

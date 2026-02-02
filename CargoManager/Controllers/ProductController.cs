@@ -1,7 +1,7 @@
 ﻿using CargoManager.Repositories;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-
 namespace CargoManager.Controllers
 {
     [Route("api/[controller]")]
@@ -14,6 +14,7 @@ namespace CargoManager.Controllers
             _repository = repository;
         }
 
+        [Authorize(Roles = "admin, employee, Customer")
         [HttpGet("GetProductById/{id}")]
         public async Task<IActionResult> GetProductById(int id)
         {
@@ -25,6 +26,7 @@ namespace CargoManager.Controllers
             return Ok(product);
         }
 
+        [Authorize(Roles = "admin, employee, Customer")]
         [HttpGet("order/{orderId}")]
         public async Task<IActionResult> GetProductsByOrderId(int orderId)
         {
@@ -36,6 +38,7 @@ namespace CargoManager.Controllers
             return Ok(products);
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpPost("AddProduct")]
         public async Task<IActionResult> AddProduct([FromBody] Product product)
         {
@@ -53,6 +56,7 @@ namespace CargoManager.Controllers
             return CreatedAtAction(nameof(GetProductById), new { id = product.ProductId }, product);
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpPut("UpdateProduct")]
         public async Task<IActionResult> UpdateProduct([FromBody] Product product)
         {
@@ -68,6 +72,7 @@ namespace CargoManager.Controllers
             return NoContent();
         }
 
+        [Authorize(Roles = "admin, employee")]
         [HttpDelete("DeleteProduct/{id}")]
         public async Task<IActionResult> DeleteProduct(int id)
         {

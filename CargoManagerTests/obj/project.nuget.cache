@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "JPftjvUXK5w=",
+  "dgSpecHash": "6zKu9gYutN0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManagerTests\\CargoManagerTests.csproj",
+  "projectFilePath": "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManagerTests\\CargoManagerTests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\RASATYAW\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\RASATYAW\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
@@ -186,7 +186,10 @@
     "C:\\Users\\RASATYAW\\.nuget\\packages\\xunit.assert\\2.9.3\\xunit.assert.2.9.3.nupkg.sha512",
     "C:\\Users\\RASATYAW\\.nuget\\packages\\xunit.core\\2.9.3\\xunit.core.2.9.3.nupkg.sha512",
     "C:\\Users\\RASATYAW\\.nuget\\packages\\xunit.extensibility.core\\2.9.3\\xunit.extensibility.core.2.9.3.nupkg.sha512",
-    "C:\\Users\\RASATYAW\\.nuget\\packages\\xunit.extensibility.execution\\2.9.3\\xunit.extensibility.execution.2.9.3.nupkg.sha512"
+    "C:\\Users\\RASATYAW\\.nuget\\packages\\xunit.extensibility.execution\\2.9.3\\xunit.extensibility.execution.2.9.3.nupkg.sha512",
+    "C:\\Users\\RASATYAW\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\RASATYAW\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\RASATYAW\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
   ],
   "logs": []
 }

@@ -46,7 +46,7 @@ namespace CargoManager.Controllers.Tests
 
             // Arrange
 
-            var testProduct = new Product { ProductId = 1, Name = "Test Product" };
+            var testProduct = new Product { ProductId = 1, ProductName = "Test Product" };
 
             _mockRepository.Setup(repo => repo.GetByIdAsync(1)).ReturnsAsync(testProduct);
 
@@ -96,9 +96,9 @@ namespace CargoManager.Controllers.Tests
 
             {
 
-                new Product { ProductId = 1, Name = "Product1" },
+                new Product { ProductId = 1, ProductName = "Product1" },
 
-                new Product { ProductId = 2, Name = "Product2" }
+                new Product { ProductId = 2, ProductName = "Product2" }
 
             };
 
@@ -126,7 +126,7 @@ namespace CargoManager.Controllers.Tests
 
             // Arrange
 
-            var product = new Product { ProductId = 1, Name = "New Product" };
+            var product = new Product { ProductId = 1, ProductName = "New Product" };
 
             _mockRepository.Setup(repo => repo.AddAsync(product)).ReturnsAsync(true);
 
@@ -152,7 +152,7 @@ namespace CargoManager.Controllers.Tests
 
             // Arrange
 
-            var product = new Product { ProductId = 1, Name = "Updated Product" };
+            var product = new Product { ProductId = 1, ProductName = "Updated Product" };
 
             _mockRepository.Setup(repo => repo.UpdateAsync(product)).ReturnsAsync(true);
 
@@ -209,4 +209,3 @@ namespace CargoManager.Controllers.Tests
     }
 
 }
-

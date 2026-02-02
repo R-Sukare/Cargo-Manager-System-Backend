@@ -57,6 +57,8 @@ namespace CargoManager.Controllers
 
                 response.Token = token;
 
+                response.Role = "admin";
+
                 return Ok(response);
 
             }
@@ -64,47 +66,27 @@ namespace CargoManager.Controllers
             return BadRequest();
 
         }
-
         private string GenerateJwtToken(Administrator existing)
-
         {
-
-            // Code to set Claim
-
             var claims = new[]
-
             {
-
                 new Claim(ClaimTypes.Name, existing.Name),
-
-                new Claim(ClaimTypes.Email, existing.Email)
-
+                new Claim(ClaimTypes.Email, existing.Email),
+                new Claim("role", "admin")
             };
 
-            // Code to generate the token
-
             var secretKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes("Thisismysecretkeyforjwtapplicationindotnet8"));
-
             var signInCredentials = new SigningCredentials(secretKey, SecurityAlgorithms.HmacSha256);
 
             var tokenOptions = new JwtSecurityToken(
-
-                issuer: "https://localhost:7237",
-
-                audience: "https://localhost:7237",
-
+                issuer: "https://localhost:7280",
+                audience: "https://localhost:4200",
                 claims: claims,
-
-                expires: DateTime.Now.AddMinutes(5),
-
+                expires: DateTime.Now.AddMinutes(30),
                 signingCredentials: signInCredentials
+            );
 
-                );
-
-            var tokenString = new JwtSecurityTokenHandler().WriteToken(tokenOptions);
-
-            return tokenString;
-
+            return new JwtSecurityTokenHandler().WriteToken(tokenOptions);
         }
 
     }

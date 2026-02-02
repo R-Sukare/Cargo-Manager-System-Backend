@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManagerTests\\CargoManagerTests.csproj": {}
+    "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManagerTests\\CargoManagerTests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManagerTests\\CargoManagerTests.csproj": {
+    "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManagerTests\\CargoManagerTests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManagerTests\\CargoManagerTests.csproj",
+        "projectUniqueName": "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManagerTests\\CargoManagerTests.csproj",
         "projectName": "CargoManagerTests",
-        "projectPath": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManagerTests\\CargoManagerTests.csproj",
+        "projectPath": "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManagerTests\\CargoManagerTests.csproj",
         "packagesPath": "C:\\Users\\RASATYAW\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManagerTests\\obj\\",
+        "outputPath": "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManagerTests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -26,15 +26,14 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\CargoManager.csproj": {
-                "projectPath": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\CargoManager.csproj"
+              "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManager\\CargoManager.csproj": {
+                "projectPath": "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManager\\CargoManager.csproj"
               }
             }
           }
@@ -49,7 +48,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -91,23 +90,37 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\CargoManager.csproj": {
+    "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManager\\CargoManager.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\CargoManager.csproj",
+        "projectUniqueName": "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManager\\CargoManager.csproj",
         "projectName": "CargoManager",
-        "projectPath": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\CargoManager.csproj",
+        "projectPath": "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManager\\CargoManager.csproj",
         "packagesPath": "C:\\Users\\RASATYAW\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\obj\\",
+        "outputPath": "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManager\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -122,7 +135,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -141,7 +153,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -185,6 +197,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -193,7 +223,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

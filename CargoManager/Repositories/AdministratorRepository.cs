@@ -13,7 +13,6 @@ namespace CargoManager.Repositories
             _context = context;
         }
 
-
         public async Task<bool> RegisterEmployeeAsync(Employee employee)
         {
             bool empAlreadyExists = await _context.Employees.AnyAsync(x => x.Email == employee.Email);

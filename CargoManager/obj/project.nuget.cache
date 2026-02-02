@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "qslDRdzP8L8=",
+  "dgSpecHash": "6CuwYaoz9Fs=",
   "success": true,
-  "projectFilePath": "C:\\Users\\RASATYAW\\Desktop\\CargoManager-Backend\\CargoManager\\CargoManager.csproj",
+  "projectFilePath": "C:\\Users\\RASATYAW\\Desktop\\CMS Project\\CargoManager-Backend\\CargoManager\\CargoManager.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\RASATYAW\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\RASATYAW\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
